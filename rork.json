@@ -1,0 +1,20 @@
+{
+  "$schema": "https://rork.com/schema/rork.json",
+  "apps": [
+    {
+      "name": "OptionFlow",
+      "path": "expo",
+      "framework": "react-native"
+    },
+    {
+      "name": "OptionFlow",
+      "path": "android",
+      "framework": "kotlin"
+    },
+    {
+      "name": "Backend",
+      "path": "backend",
+      "framework": "supabase"
+    }
+  ]
+}
